@@ -1,0 +1,16 @@
+[package]
+name = "WeatherOracle"
+version = "1.0.0"
+authors = []
+
+[addresses]
+weather_add = "483ccca76975a0daf1bbd98f1ea8351b0cc8326291c8bdb7dac4d803ac4ef3a3"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
